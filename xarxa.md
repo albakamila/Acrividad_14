@@ -1,0 +1,1 @@
+TOPOLOGIA: Xarxa en estrella
